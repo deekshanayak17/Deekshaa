@@ -1,13 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Deeksha Nayak — AWS Cloud and DevOps">
-  <rect width="900" height="260" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-  <path d="M0 42H900" stroke="#30363d"/>
-  <path d="M0 14Q0 0 14 0H886Q900 0 900 14V42H0Z" fill="#161b22"/>
-  <circle cx="25" cy="21" r="6" fill="#ff5f56"/><circle cx="47" cy="21" r="6" fill="#ffbd2e"/><circle cx="69" cy="21" r="6" fill="#27c93f"/>
-  <text x="450" y="26" text-anchor="middle" font-family="monospace" font-size="12" fill="#8b949e">deeksha@cloud: ~/portfolio</text>
-  <text x="32" y="91" font-family="monospace" font-size="16" font-weight="700" fill="#2dd4bf">$ whoami</text>
-  <text x="32" y="132" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#e6edf3">Deeksha Nayak</text>
-  <text x="32" y="165" font-family="monospace" font-size="18" fill="#38bdf8">AWS Cloud &amp; DevOps</text>
-  <text x="32" y="205" font-family="monospace" font-size="14" fill="#8b949e">$ cat focus.txt</text>
-  <text x="32" y="230" font-family="monospace" font-size="15" fill="#a3e635">Build. Automate. Scale. Secure.</text>
-  <text x="820" y="185" text-anchor="middle" font-family="monospace" font-size="86" font-weight="700" fill="#2dd4bf" opacity="0.10">&gt;_</text>
+<style>.mono{font-family:'Fira Code','Courier New',monospace}.sans{font-family:Arial,Helvetica,sans-serif}</style>
+
+<rect x="1" y="1" width="898" height="258" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<path d="M0 42H900" stroke="#30363d"/><path d="M14 1H886Q899 1 899 14V42H1V14Q1 1 14 1Z" fill="#161b22"/>
+<circle cx="25" cy="21" r="6" fill="#ff5f56"/><circle cx="47" cy="21" r="6" fill="#ffbd2e"/><circle cx="69" cy="21" r="6" fill="#27c93f"/>
+<text x="450" y="26" text-anchor="middle" class="mono" font-size="12" fill="#8b949e">deeksha@cloud: ~/portfolio</text>
+<text x="32" y="91" class="mono" font-size="16" font-weight="700" fill="#2dd4bf">$ whoami</text>
+<text x="32" y="132" class="sans" font-size="30" font-weight="700" fill="#e6edf3">Deeksha Nayak</text>
+<text x="32" y="165" class="mono" font-size="18" fill="#38bdf8">AWS Cloud &amp; DevOps</text>
+<text x="32" y="205" class="mono" font-size="14" fill="#8b949e">$ cat focus.txt</text>
+<text x="32" y="230" class="mono" font-size="15" fill="#a3e635">Build. Automate. Scale. Secure.</text>
+<text x="820" y="185" text-anchor="middle" class="mono" font-size="86" font-weight="700" fill="#2dd4bf" opacity=".10">&gt;_</text>
 </svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="52" viewBox="0 0 900 52" role="img" aria-label="Footer">
+<style>.mono{font-family:'Fira Code','Courier New',monospace}.sans{font-family:Arial,Helvetica,sans-serif}</style>
+
+<path d="M1 1H899" stroke="#d0d7de"/>
+<text x="450" y="33" text-anchor="middle" class="mono" font-size="12" fill="#59636e">Build. Automate. Scale. Secure.</text>
+</svg>

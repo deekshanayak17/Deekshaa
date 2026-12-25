@@ -1,19 +1,21 @@
-# Deeksha Nayak — GitHub profile repository
+# Deeksha Nayak — GitHub profile assets
 
-This repository contains a simple resume-based README, dark/light terminal header assets, and the script used to regenerate those headers.
+This repository contains a resume-based profile README and personalized SVG assets in dark and light variants.
 
-## Regenerate the header images
+## Regenerate the assets
 
 Requirements: Python 3.9+ (standard library only).
 
-From the repository root:
+Run from the repository root:
 
 ```bash
 python3 generator/generate.py
 ```
 
-The README loads the generated images from `assets/dark/header.svg` and `assets/light/header.svg` on the `main` branch.
+The script regenerates the terminal header, about, skills, experience, credentials, section dividers, contact badges and project cards under `assets/dark/` and `assets/light/`.
 
-## Optional contribution-snake workflow
+## Contribution snake workflow
 
-The workflow in `.github/workflows/snake.yml` generates contribution-snake SVGs in an `output` branch. It is independent of the README layout. Run it manually from the repository's Actions tab or let its schedule run. The repository's Actions settings must allow workflows to write repository contents.
+`.github/workflows/snake.yml` generates contribution-snake SVGs in the `output` branch. It runs on pushes, daily, or manually from the Actions tab. In repository Settings → Actions → General, ensure workflows have read and write permissions for repository contents.
+
+The README is intentionally kept simple and does not require these decorative assets to render.

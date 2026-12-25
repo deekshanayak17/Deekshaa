@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="100" viewBox="0 0 900 100" role="img" aria-label="Connect with Deeksha">
+<style>.mono{font-family:'Fira Code','Courier New',monospace}.sans{font-family:Arial,Helvetica,sans-serif}</style>
+
+<rect x="1" y="1" width="898" height="98" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="30" y="42" class="sans" font-size="22" font-weight="700" fill="#e6edf3">Let's connect</text>
+<text x="30" y="70" class="sans" font-size="15" fill="#8b949e">Interested in AWS Cloud and DevOps opportunities.</text>
+<text x="850" y="59" text-anchor="end" class="mono" font-size="26" font-weight="700" fill="#2dd4bf">↗</text>
+</svg>

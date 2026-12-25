@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="Deeksha Nayak professional experience">
+<style>.mono{font-family:'Fira Code','Courier New',monospace}.sans{font-family:Arial,Helvetica,sans-serif}</style>
+
+<rect x="1" y="1" width="898" height="268" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<rect x="1" y="1" width="898" height="52" rx="12" fill="#161b22"/>
+<rect x="1" y="38" width="898" height="15" fill="#161b22"/>
+<text x="28" y="34" class="mono" font-size="17" font-weight="700" fill="#2dd4bf">PROFESSIONAL EXPERIENCE</text>
+<text x="34" y="84" class="sans" font-size="16" fill="#e6edf3">IT Infrastructure — Elogixa Technology India Pvt. Ltd.</text>
+<text x="34" y="116" class="sans" font-size="16" fill="#e6edf3">November 2024 – Present | Karkala, Karnataka, India</text>
+<text x="34" y="148" class="sans" font-size="16" fill="#e6edf3">Entra ID user lifecycle, permissions, groups, devices and MFA</text>
+<text x="34" y="180" class="sans" font-size="16" fill="#e6edf3">Microsoft 365 licence allocation, reclamation and renewals</text>
+<text x="34" y="212" class="sans" font-size="16" fill="#e6edf3">Data-centre deployment, structured cabling and server setup</text>
+
+</svg>

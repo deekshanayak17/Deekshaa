@@ -1,13 +1,8 @@
-<div align="center">
+# Deeksha Nayak
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deekshanayak17/Deekshaa/main/assets/light/header.svg" />
-  <img src="https://raw.githubusercontent.com/deekshanayak17/Deekshaa/main/assets/dark/header.svg" width="100%" alt="Deeksha Nayak — AWS Cloud and DevOps" />
-</picture>
+**AWS Cloud & DevOps | AWS Certified Solutions Architect – Associate**
 
 [LinkedIn](https://www.linkedin.com/in/deeksha-nayak-368243306) · [Email](mailto:deekshanayak10@gmail.com) · [GitHub](https://github.com/deekshanayak17)
-
-</div>
 
 ## About Me
 
