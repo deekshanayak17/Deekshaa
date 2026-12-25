@@ -1,14 +1,19 @@
-# Deeksha Nayak
+<div align="center">
 
-**AWS Cloud & DevOps | AWS Certified Solutions Architect – Associate**
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deekshanayak17/Deekshaa/main/assets/light/header.svg" />
+  <img src="https://raw.githubusercontent.com/deekshanayak17/Deekshaa/main/assets/dark/header.svg" width="100%" alt="Deeksha Nayak — AWS Cloud and DevOps" />
+</picture>
 
 [LinkedIn](https://www.linkedin.com/in/deeksha-nayak-368243306) · [Email](mailto:deekshanayak10@gmail.com) · [GitHub](https://github.com/deekshanayak17)
 
+</div>
+
 ## About Me
 
-AWS Certified Solutions Architect – Associate with 2 years of experience in IT Infrastructure at Elogixa Technology India Pvt. Ltd. Experienced in Microsoft Entra ID administration, Microsoft 365 licence management, user access management and infrastructure operations.
+AWS Certified Solutions Architect – Associate with **2 years of experience in IT Infrastructure** at Elogixa Technology India Pvt. Ltd. Experienced in Microsoft Entra ID administration, Microsoft 365 licence management, user access management and infrastructure operations.
 
-Currently transitioning into AWS Cloud and DevOps Engineering, with hands-on project experience using AWS, Linux, Git, GitHub, Docker, Jenkins and Kubernetes.
+Currently transitioning into **AWS Cloud and DevOps Engineering**, with hands-on project experience using AWS, Linux, Git, GitHub, Docker, Jenkins and Kubernetes.
 
 ## Technical Skills
 

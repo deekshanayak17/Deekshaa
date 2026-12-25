@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Deeksha Nayak — AWS Cloud and DevOps">
+  <rect width="900" height="260" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <path d="M0 42H900" stroke="#d0d7de"/>
+  <path d="M0 14Q0 0 14 0H886Q900 0 900 14V42H0Z" fill="#f6f8fa"/>
+  <circle cx="25" cy="21" r="6" fill="#ff5f56"/><circle cx="47" cy="21" r="6" fill="#ffbd2e"/><circle cx="69" cy="21" r="6" fill="#27c93f"/>
+  <text x="450" y="26" text-anchor="middle" font-family="monospace" font-size="12" fill="#59636e">deeksha@cloud: ~/portfolio</text>
+  <text x="32" y="91" font-family="monospace" font-size="16" font-weight="700" fill="#0d9488">$ whoami</text>
+  <text x="32" y="132" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328">Deeksha Nayak</text>
+  <text x="32" y="165" font-family="monospace" font-size="18" fill="#0284c7">AWS Cloud &amp; DevOps</text>
+  <text x="32" y="205" font-family="monospace" font-size="14" fill="#59636e">$ cat focus.txt</text>
+  <text x="32" y="230" font-family="monospace" font-size="15" fill="#4d7c0f">Build. Automate. Scale. Secure.</text>
+  <text x="820" y="185" text-anchor="middle" font-family="monospace" font-size="86" font-weight="700" fill="#0d9488" opacity="0.10">&gt;_</text>
+</svg>
